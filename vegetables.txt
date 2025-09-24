@@ -1,1 +1,2 @@
 Added brocoli to vegetables.txt
+Added carrot to vegetables.txt
