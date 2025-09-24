@@ -1,0 +1,2 @@
+Adding banana to fruits.txt
+Adding orange to fruits.txt
